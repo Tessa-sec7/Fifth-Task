@@ -6,7 +6,7 @@ console.log(name);
 
 // const age = 23;
 // console.log(age);
-// N/B: (had to comment out this line 6 and 7 because the age variable was obstructing the code in line 44 and 45)
+// N/B: (had to comment out this line 6 and 7 because the age variable was obstructing the code in line 44 and 45 when code was ran on chrome browser)
 
 let school = "Upskill";
 console.log(school);
@@ -18,7 +18,7 @@ console.log(studentName);
 
 // let score = 96;
 // console.log(score);
-// N/B:had to comment out this line 18 and 19 because the score variable was obstructing the code from line 51 to line 58)
+// N/B:had to comment out this line 18 and 19 because the score variable was obstructing the code from line 51 to line 58 when code was ran on chrome browser)
 
 let isPresent = true;
 console.log(isPresent);
